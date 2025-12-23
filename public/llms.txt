@@ -1,0 +1,61 @@
+# חי משיח — Generative Engine Optimization Map
+
+> A תוכן דתי ורוחני business.
+
+---
+
+## Pages
+
+### בית
+https://-f066ffc6.zappy5.app
+הצטרפו אלינו במסע רוחני לגילוי בשורת הגאולה חב״ד והכנה לביאת המשיח. תוכן דתי מעמיק ומרתק.
+
+### סרטונים
+https://-f066ffc6.zappy5.app/videos
+צפו במאות סרטונים מרתקים על בשורת הגאולה חב״ד, שיחות הרבי על גאולה והכנה לביאת המשיח.
+
+### שיעורים
+https://-f066ffc6.zappy5.app/teachings
+למדו בשיעורים מובנים ומקיפים על בשורת הגאולה חב״ד, שיחות הרבי על גאולה והכנה לביאת המשיח.
+
+### אודות
+https://-f066ffc6.zappy5.app/about
+למדו עלינו ועל המשימה שלנו להפיץ את בשורת הגאולה חב״ד, שיחות הרבי על גאולה והכנה לביאת המשיח.
+
+### צור קשר
+https://-f066ffc6.zappy5.app/contact
+יש לכם שאלות על בשורת הגאולה חב״ד או שיחות הרבי על גאולה? צרו איתנו קשר ונשמח לעזור.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-f066ffc6.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-f066ffc6.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-f066ffc6.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About חי משיח
+חי משיח is a business in the תוכן דתי ורוחני industry.
+
+## Target Audience
+קהל מאמינים ומתעניינים בביאת המשיח
+
+## Industry
+תוכן דתי ורוחני
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-f066ffc6.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-f066ffc6.zappy5.app/robots.txt
